@@ -1,0 +1,5 @@
+body { background: #eef2f7; font-family: Arial, sans-serif; }
+.resume { max-width: 650px; margin: 30px auto; background: white; padding: 24px; border-radius: 8px; }
+.header { background: #1f3a5f; color: white; text-align: center; padding: 16px; border-radius: 6px; }
+.section { margin-top: 20px; }
+.section h2 { color: #1f3a5f; border-bottom: 2px solid #1f3a5f; }
